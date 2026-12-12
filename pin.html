@@ -1,0 +1,79 @@
+<html>
+<head>
+</head>
+<title>
+pincode
+</title>
+<style>
+body{
+background-color:#32104A;
+}
+h1{
+text-align:center;
+color:silver;
+font-size:3cm;
+text-shadow:0 0 15px white;
+margin-top:1cm;
+}
+.pin{
+text-align:center;
+background-color:lavender;
+border-radius:25px;
+width:350px;
+padding:0.5cm; margin-left:15cm;
+}
+h2{
+font-size:1.5cm;
+}
+.a{
+border-radius:30px;
+font-size:1.2cm;
+}
+button{
+background-color:#32104A;
+color:white;
+margin:0.3cm;
+padding:0.2cm;
+border:2px solid silver;
+border-radius:25px;
+font-size:1.5cm;
+}
+p{
+color:silver;
+text-align:center;
+font-size:0.9cm;
+}
+button:hover{
+font-size:1.7cm;
+background-color:purple;
+}
+
+</style>
+</head>
+<script>
+function checkPIN() {
+    let enteredPIN = document.getElementById("pinInput").value;
+
+    if (enteredPIN === "0512") {
+        window.location.href = "surprise.html";
+    }
+    else {
+        document.getElementById("message").innerHTML =
+        "Access Denied! Try again!";
+    }
+}
+</script>
+</script>
+<body>
+<h1> A little secret awaits</h1>
+<div class="pin">
+<h2>🔐Enter the pin</h2>
+<div class="a">
+<input type="password" id="pinInput" placeholder="Enter your pin">
+</div>
+<button onclick ="checkPIN()">Unlock✨</button>
+<p id="message"></p>
+</div>
+<p>Hint: Its your birthdate💜</p>
+</body>
+</html>

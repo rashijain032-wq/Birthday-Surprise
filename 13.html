@@ -1,0 +1,195 @@
+
+<html>
+<head>
+<title>Birthday Lucky Wheel</title>
+
+<style>
+body {
+    background-color: #170D2E;
+    background-image:
+        radial-gradient(circle at top left, #593477, transparent 45%),
+        radial-gradient(circle at bottom right, #174E63, transparent 45%);
+    border: 9px double #D4AF37;
+    margin: 25px;
+    padding: 25px;
+    min-height: 100vh;
+    box-sizing: border-box;
+    text-align: center;
+    font-family: Georgia;
+}
+
+h1 {
+    color: #FFE6A7;
+    font-size: 1.3cm;
+    text-shadow: 0 0 15px #D4AF37;
+}
+
+p {
+    color: #F8E8D0;
+    font-size: 22px;
+}
+
+.wheel-container {
+    position: relative;
+    width: 340px;
+    height: 340px;
+    margin: 35px auto;
+}
+
+.pointer {
+    position: absolute;
+    top: -18px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #FFD700;
+    font-size: 40px;
+    z-index: 2;
+}
+
+.wheel {
+    width: 100%;
+    height: 100%;
+    border: 7px solid #D4AF37;
+    border-radius: 50%;
+    background: conic-gradient(
+        #FF6B81 0deg 60deg,
+        #B58CFF 60deg 120deg,
+        #00BFA6 120deg 180deg,
+        #FFD166 180deg 240deg,
+        #FF9F43 240deg 300deg,
+        #70C1FF 300deg 360deg
+    );
+    transition: transform 5s cubic-bezier(.15,.7,.15,1);
+    box-shadow: 0 0 25px #D4AF37;
+}
+
+.labels {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.labels span {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 105px;
+    margin-left: -52px;
+    margin-top: -12px;
+    color: #170D2E;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.labels span:nth-child(1) { transform: rotate(30deg) translateY(-112px) rotate(-30deg); }
+.labels span:nth-child(2) { transform: rotate(90deg) translateY(-112px) rotate(-90deg); }
+.labels span:nth-child(3) { transform: rotate(150deg) translateY(-112px) rotate(-150deg); }
+.labels span:nth-child(4) { transform: rotate(210deg) translateY(-112px) rotate(-210deg); }
+.labels span:nth-child(5) { transform: rotate(270deg) translateY(-112px) rotate(-270deg); }
+.labels span:nth-child(6) { transform: rotate(330deg) translateY(-112px) rotate(-330deg); }
+
+button {
+    background-color: #D4AF37;
+    color: #170D2E;
+    border: 3px solid #FFE6A7;
+    border-radius: 25px;
+    padding: 13px 35px;
+    font-size: 23px;
+    cursor: pointer;
+    box-shadow: 0 0 18px #D4AF37;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+#result {
+    color: #FFE6A7;
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>THE BIRTHDAY LUCKY WHEEL</h1>
+
+<p>Let's discover your special birthday award!</p>
+
+<div class="wheel-container">
+
+    <div class="pointer">▼</div>
+
+    <div class="wheel" id="wheel"></div>
+
+    <div class="labels">
+        <span>Golden Heart</span>
+        <span>Queen of Kindness</span>
+        <span>Inspiration Star</span>
+        <span>Best Teacher</span>
+        <span>Happiness Champion</span>
+        <span>Forever Special</span>
+    </div>
+
+</div>
+
+<button onclick="spinWheel()">SPIN THE WHEEL 🎡</button>
+
+<p id="result">Your surprise awaits!</p>
+
+<script>
+
+let spinning = false;
+let rotation = 0;
+
+function spinWheel() {
+
+    if (spinning) {
+        return;
+    }
+
+    spinning = true;
+
+    let wheel = document.getElementById("wheel");
+    let result = document.getElementById("result");
+
+    result.innerHTML = "The magic is happening... ✨";
+
+    let award = Math.floor(Math.random() * 6);
+
+    let extraSpins = 360 * 5;
+    let finalAngle = 30 + award * 60;
+
+    rotation += extraSpins + (360 - finalAngle);
+
+    wheel.style.transform = "rotate(" + rotation + "deg)";
+
+    setTimeout(function() {
+
+        let awards = [
+            "🏆 Golden Heart Award!",
+            "👑 Queen of Kindness!",
+            "⭐ Inspiration Star!",
+            "💗 World's Best Teacher!",
+            "🌸 Happiness Champion!",
+            "✨ Forever Special!"
+        ];
+
+        result.innerHTML = awards[award];
+
+        spinning = false;
+
+    }, 5100);
+
+}
+
+</script>
+
+</body>
+</html>
+

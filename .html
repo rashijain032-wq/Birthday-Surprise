@@ -1,0 +1,191 @@
+
+<html>
+<head>
+<title>Annual Birthday Awards</title>
+
+<style>
+
+body {
+    background-color: #F6E8C9;
+    border: 9px double #8A302E;
+    outline: 3px solid #D4AF37;
+    outline-offset: -18px;
+    margin: 20px;
+    padding: 35px;
+    text-align: center;
+    font-family: Georgia;
+}
+
+/* Main heading */
+
+h1 {
+    color: #8A302E;
+    padding-top: 0.5cm;
+    font-size: 1.5cm;
+    text-shadow: 2px 2px 5px #D4AF37;
+    animation: float 1.5s ease-out;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(-100px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Top decoration */
+
+.stars {
+    color: #D4AF37;
+    font-size: 30px;
+    letter-spacing: 15px;
+    text-shadow: 0 0 12px #D4AF37;
+}
+
+/* Divider */
+
+hr {
+    border: none;
+    border-top: 5px double #8A302E;
+    margin: 30px 0;
+}
+
+/* Award cards */
+
+.award {
+    background-color: #FFF1D6;
+    border: 3px double #D4AF37;
+    padding: 20px;
+    margin: 25px auto;
+    max-width: 650px;
+    box-shadow: 0 5px 15px #C6A66B;
+    animation: appear 1.5s ease-out;
+    transition: 0.4s;
+}
+
+.award:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 25px #D4AF37;
+}
+
+.award h3 {
+    color: #8A174D;
+    font-size: 0.8cm;
+    margin: 10px;
+}
+
+.award p {
+    color: #34251B;
+    font-size: 22px;
+    line-height: 1.5;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Ending line */
+
+.ending {
+    color: #8A302E;
+    font-size: 25px;
+    font-weight: bold;
+    margin: 35px;
+    text-shadow: 0 0 5px #D4AF37;
+}
+
+/* Button */
+
+button {
+    background-color: #34251B;
+    color: #FFF1D6;
+    font-size: 22px;
+    border: 3px solid #D4AF37;
+    position: fixed;
+    right: 3%;
+    bottom: 2%;
+    padding: 12px 30px;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 0 0 15px #D4AF37;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #8A302E;
+    transform: scale(1.1);
+    box-shadow: 0 0 25px #D4AF37;
+}
+
+</style>
+</head>
+
+<body>
+
+<p class="stars">✦ ★ ✦ ★ ✦</p>
+
+<h1>🏆 ANNUAL BIRTHDAY AWARDS</h1>
+
+<p style="color:#8A302E; font-size:20px; letter-spacing:3px;">
+A CELEBRATION OF AN EXTRAORDINARY TEACHER
+</p>
+
+<hr>
+
+<div class="award">
+
+    <h3>💗 GOLDEN HEART AWARD</h3>
+
+    <p>
+    For kindness that makes everyone feel special.
+    </p>
+
+</div>
+
+<div class="award">
+
+    <h3>🌟 THE INSPIRATION AWARD</h3>
+
+    <p>
+    For motivating others to dream bigger.
+    </p>
+
+</div>
+
+<div class="award">
+
+    <h3>👑 THE FOREVER SPECIAL AWARD</h3>
+
+    <p>
+    For being an unforgettable teacher!
+    </p>
+
+</div>
+
+<hr>
+
+<p class="ending">
+THREE AWARDS. ONE EXTRAORDINARY TEACHER!
+</p>
+
+<p class="stars">✦ ★ ✦ ★ ✦</p>
+
+<button onclick="window.location.href='12.html'">
+NEXT 💗
+</button>
+
+</body>
+</html>

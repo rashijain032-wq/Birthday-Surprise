@@ -1,0 +1,126 @@
+<html>
+<head>
+<title> 1</title>
+
+<style>
+
+body {
+    background-color: #170D2E;
+    background-image:
+        radial-gradient(ellipse at 15% 20%, #174E63 0%, transparent 40%),
+        radial-gradient(ellipse at 85% 20%, #593477 0%, transparent 45%),
+        radial-gradient(ellipse at 50% 90%, #55264F 0%, transparent 45%),
+        linear-gradient(135deg, #170D2E, #29205A, #101D3D);
+
+    border: 9px double #00E5C3;
+    padding: 30px;
+    margin: 30px;
+    box-sizing: border-box;
+    min-height: 100vh;
+    text-align: center;
+}
+
+h3 {
+    color: #A5F3FC;
+    text-align: center;
+    font-size: 1cm;
+    letter-spacing: 5px;
+    text-shadow: 0 0 15px #00E5C3;
+    margin-top: 1cm;
+}
+
+h1 {
+    font-size: 13cm;
+    display: inline-block;
+    vertical-align: middle;
+    margin: 20px;
+    background: linear-gradient(
+        135deg,
+        #00E5C3,
+        #A5F3FC,
+        #B58CFF,
+        #FF6B81,
+        #FFD1E8
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 2s infinite alternate, float 3s ease-out 1;
+}
+
+h2 {
+    color: #FFFFFF;
+    text-align: right;
+    font-size: 2cm;
+    padding-left: 2cm;
+    display: inline-block;
+    vertical-align: middle;
+    text-shadow: 0 0 20px #B58CFF;
+    animation: quoteReveal 2s ease-out;
+}
+@keyframes shine{
+from{
+opacity:0.3;
+text-shadow:0 0 50px blue;
+}
+to{
+opacity:1;
+text-shadow:0 0 250px green,
+            0 0 400px blue;
+}
+}
+@keyframes float{
+ 0% {
+        transform: translateY(-200px);
+    }
+50%{
+         transform:translateY(150px);
+}
+100%{
+           transform:translateY(50px);
+}
+}
+@keyframes quoteReveal{
+  from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+button {
+    position: fixed;
+    bottom: 30px;
+    left: 80%;
+       color: #170D2E;
+    background-color: #00E5C3;
+    border: 3px solid #A5F3FC;
+    border-radius: 25px;
+    padding: 12px 35px;
+    font-size: 0.8cm;
+       cursor: pointer;
+}
+
+button:hover {
+   font-size:1.9cm;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>1</h1>
+
+<h2>The wait is almost over.....</h2>
+
+<button onclick="window.location.href='hbd.html'">
+    NEXT
+</button>
+
+</body>
+</html>

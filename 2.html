@@ -1,0 +1,105 @@
+<html>
+<head>
+<title>2</title>
+<style>
+body{
+background-color:black;
+border:9px double #C0C0C0;
+padding:30px;
+margin:30px;
+ box-sizing: border-box;
+    min-height: 100vh;
+}
+h1{
+color:#777777;
+margin-top:1cm;
+animation: shine 2s infinite alternate,
+           float 3s ease-out 1;
+font-size:13cm;
+display:inline-block;
+vertical-align:middle;
+  background: linear-gradient(
+        135deg,
+        #FFFFFF,
+        #C0C0C0,
+        #F8F6F2,
+        #A9A9A9,
+        #FFFFFF
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 30px #FFFFFF;
+padding-left:1.4cm;
+}
+@keyframes shine{
+from{
+opacity:0.3;
+text-shadow:0 0 50px gold;
+}
+to{
+opacity:1;
+text-shadow:0 0 250px gold,
+            0 0 400px goldenrod;
+}
+}
+@keyframes float{
+ 0% {
+        transform: translateY(-200px);
+    }
+50%{
+         transform:translateY(150px);
+}
+100%{
+           transform:translateY(50px);
+}
+}
+
+h2{
+color:#E6BE8A;
+text-align:right;
+animation: quoteReveal 2s ease-out;
+font-size:2cm;
+padding-top:0;
+padding-left:5cm;
+vertical-align:middle;
+display:inline-block;
+padding-right:1cm;
+}
+@keyframes quoteReveal{
+  from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+button{
+color:white;
+border-radius:25px;
+ position: fixed;
+ bottom: 30px;
+border:3px solid #C0C0C0;
+right: 8%;
+font-size:0.8cm;
+background-color:black;
+
+} 
+button:hover{
+font-size:1.7cm;
+}
+ 
+
+
+
+
+</style>
+</head>
+<body>
+<h1>2<h1>
+<h2>Something big is around <br>the corner.....</h2>
+<button onclick="window.location.href='1.html'">Next</button>
+</body>
+</html>

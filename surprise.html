@@ -1,0 +1,97 @@
+<html>
+<head>
+<title>5</title>
+<style>
+body{
+background-color:#063B2E;
+text-align:left;
+overflow:hidden;
+height:100vh;
+margin:0;
+justify-content:center;
+display:flex;
+align-items:center;
+  background: linear-gradient(135deg, #021F17, #075B42, #063B2E);
+position: relative;
+overflow: hidden;
+border: 5px double gold;
+border-radius:6px;
+margin-top:1cm;
+margin:2cm;
+    }
+h1{
+font-size:13cm;
+color:#FFD700;
+display:inline-block;
+text-align:left;
+animation: shine 2s infinite alternate,
+           float 3s ease-out 1;
+animation-duration:2s;
+padding-left:2cm
+}
+@keyframes shine{
+from{
+opacity:0.3;
+text-shadow:0 0 50px gold;
+}
+to{
+opacity:1;
+text-shadow:0 0 250px gold;
+            0 0 400px goldenrod;
+}
+}
+@keyframes float{
+ 0% {
+        transform: translateY(-200px);
+    }
+50%{
+         transform:translateY(150px);
+}
+100%{
+           transform:translateY(50px);
+}
+}
+button{
+background-color:#123C32;
+color:gold;
+position:fixed;
+bottom:5px;
+right:6%;
+border-radius:20px;
+cursor:pointer;
+font-size:25px;
+border:2px solid gold;
+margin-right:2px;
+margin-bottom:2px;
+border-shadow:0 0 15px gold;
+}
+button:hover{
+font-size:1cm;
+}
+h2{
+color:#FFD76A;
+text-align:center;
+font-size:2cm;
+animation: quoteReveal 2s ease-out;
+}
+@keyframes quoteReveal{
+  from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+</style>
+</head>
+<body>
+<h1>5</h1>
+<h2>Get ready for a moment to remember....</h2>
+<button onclick="window.location.href='4.html'"> Next</button>
+</body>
+</html>
